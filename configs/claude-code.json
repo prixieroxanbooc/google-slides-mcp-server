@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gslides": {
+      "type": "http",
+      "url": "https://YOUR-CLOUD-RUN-URL/mcp",
+      "headers": {
+        "x-api-key": "your-email@example.com"
+      }
+    }
+  }
+}

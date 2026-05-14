@@ -1,0 +1,21 @@
+{
+  "name": "gslides-mcp",
+  "version": "0.1.0",
+  "description": "Google Slides MCP server (HTTP, per-user OAuth) for Cloud Run",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.10.0",
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "express": "^4.19.2",
+    "googleapis": "^148.0.0",
+    "zod": "^3.24.3"
+  }
+}
